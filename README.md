@@ -74,4 +74,4 @@ hobbies: [ "Handball", "Cinema", "Climbing", "Learning new languages" ]
 </a>
 </div>
 
-<br><br>*<small>last update: 12/15/2026, 10:30:05 PM </small>*
+<br><br>*<small>last update: 12/16/2026, 10:25:29 PM </small>*
